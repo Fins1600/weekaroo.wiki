@@ -1,4 +1,4 @@
-# Weekaroo Wiki
+## Weekaroo Wiki
 
 Weekaroo is a local-first wall dashboard for families, roommates, classrooms, and small teams. It runs on hardware you control and shows a weekly calendar, local weather, rotating notes, timers, countdowns, daily facts, and optional AI-generated dashboard messages.
 
