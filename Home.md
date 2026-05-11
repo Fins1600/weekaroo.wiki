@@ -4,7 +4,7 @@ Weekaroo is a local-first wall dashboard for families, roommates, classrooms, an
 
 Repository: https://github.com/Fins1600/weekaroo
 
-## What Weekaroo is for
+# What Weekaroo is for
 
 Weekaroo is designed for:
 
@@ -15,7 +15,7 @@ Weekaroo is designed for:
 
 Weekaroo may be more than you need if all you want is a shared Google Calendar. It starts making sense when the screen is meant to be an always-on household board.
 
-## Core features
+# Core features
 
 - 7-day calendar view from one or more ICS calendar feeds
 - Local weather by ZIP/postal code
@@ -26,7 +26,7 @@ Weekaroo may be more than you need if all you want is a shared Google Calendar. 
 - Optional OpenAI-compatible AI message generation, handled server-side
 - Local-first configuration, no hosted account required
 
-## Start here
+# Start here
 
 - [[Quick Start]]
 - [[Configuration]]
@@ -35,6 +35,6 @@ Weekaroo may be more than you need if all you want is a shared Google Calendar. 
 - [[Privacy and Secrets]]
 - [[FAQ]]
 
-## Project posture
+# Project posture
 
 Weekaroo is MIT licensed and meant to be easy to run, inspect, and customize. It is intentionally local/LAN-oriented. Do not expose it directly to the public internet without adding authentication, HTTPS, and a real threat model.
